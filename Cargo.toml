@@ -20,7 +20,7 @@ apex-io = { path = "crates/apex-io", version = "0.2.0" }
 apex-camera-models = { path = "crates/apex-camera-models", version = "0.2.0" }
 
 # External dependencies (shared versions)
-nalgebra = { version = "0.34" }
+nalgebra = { version = "0.35" }
 faer = { version = "0.24", features = ["sparse"] }
 rayon = "1.12"
 thiserror = "2.0.18"
